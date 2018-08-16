@@ -1,6 +1,4 @@
-## Just a little section to keep track of my thoughts
-
-### TODO
+## TODO
 ```backup.sh```
 - [x] Add a "check variables" statement before the script executes anything... (should stop some bugs)
    * Only checks ```savemethod```&```autoupdate```for now
