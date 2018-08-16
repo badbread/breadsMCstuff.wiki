@@ -6,6 +6,7 @@
 - [x] Add option to toggle logging on or off
 - [ ] Add function to use RCON instead of screen 
 - [ ] Add cron file instructions
+- [ ] **FIX** Pushover command leaving junk in terminal screen
 
 ***
 
