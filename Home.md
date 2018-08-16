@@ -5,6 +5,7 @@
 - [ ] Remove pushover dependency
 - [x] Add option to toggle logging on or off
 - [ ] Add function to use RCON instead of screen 
+- [ ] Add cron file instructions
 
 ***
 
